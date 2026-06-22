@@ -1,17 +1,13 @@
 import { StatusBar } from 'expo-status-bar';
 
-// Hooks de navegação entre telas
 import { useNavigation, useRoute } from '@react-navigation/native';
 
-// Hooks de estado e ciclo de vida
 import { useState, useEffect } from 'react';
 
 import { StyleSheet, Text, View, TextInput, TouchableOpacity, Alert } from 'react-native';
 
-// Componente de seleção (dropdown)
 import { Picker } from '@react-native-picker/picker';
 
-// Sua instância do Axios
 import api from '../../api/api';
 
 export default function ProdutoScreenEditar() {
@@ -42,7 +38,7 @@ export default function ProdutoScreenEditar() {
         carregarCategorias();
 
         if (route.params) {
-            setIdCategoria(route.params.idCategoria); // recebe ID
+            setIdCategoria(route.params.idCategoria); 
             setIdProduto(route.params.idProduto);
             setNomeProduto(route.params.nome);
             setValorProduto(route.params.valor)

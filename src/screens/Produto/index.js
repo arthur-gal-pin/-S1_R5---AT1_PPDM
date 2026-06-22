@@ -1,13 +1,10 @@
 // Importa a barra de status do Expo
 import { StatusBar } from 'expo-status-bar';
 
-// Hooks do React para estado e memorização de funções
-import { useState, useCallback } from 'react'; // Removido useEffect para evitar chamadas duplicadas
+import { useState, useCallback } from 'react'; 
 
-// Componentes básicos de interface do React Native
 import { StyleSheet, Text, View, TouchableOpacity, FlatList, Alert } from 'react-native';
 
-// Hooks de navegação entre telas
 import { useNavigation, useFocusEffect } from '@react-navigation/native';
 
 import api from '../../api/api';
@@ -41,7 +38,6 @@ export default function ProdutoScreen() {
   }
 
   function openEdit(item) {
-    // Substitua pelo nome exato da sua tela de edição de produtos
     navigation.navigate('ProdutoScreenEditar', item);
   }
 

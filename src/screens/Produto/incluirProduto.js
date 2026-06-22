@@ -1,18 +1,15 @@
 import { StatusBar } from 'expo-status-bar';
 import * as ImagePicker from 'expo-image-picker';
 
-// Hooks de navegação entre telas
 import { useNavigation } from '@react-navigation/native';
 
-// Hooks de estado e ciclo de vida
 import { useState, useEffect } from 'react';
 
 import { StyleSheet, Text, View, TextInput, TouchableOpacity, Alert, Button, Image } from 'react-native';
 
-// Componente de seleção (dropdown)
 import { Picker } from '@react-native-picker/picker';
 
-// Sua instância do Axios
+//Instância do Axios
 import api from '../../api/api';
 
 export default function ProdutoScreenIncluir() {
@@ -26,7 +23,6 @@ export default function ProdutoScreenIncluir() {
 
   const [imagemUri, setImagemUri] = useState(null);
 
-  // Executa ao montar a tela
   useEffect(() => {
     async function carregarCategorias() {
       try {

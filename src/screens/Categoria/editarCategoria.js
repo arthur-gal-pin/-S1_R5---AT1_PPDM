@@ -1,20 +1,16 @@
 import { StatusBar } from 'expo-status-bar';
-// Hook para navegação entre telas
 import { useNavigation, useRoute } from '@react-navigation/native';
-// Hooks de estado e ciclo de vida
 import { useState, useEffect } from 'react';
-// Componentes básicos do React Native
 import { StyleSheet, Text, View, TextInput, TouchableOpacity, Alert } from 'react-native';
 import api from '../../api/api';
 
 export default function CategoriaScreenEditar() {
-  // Hook para acessar os parâmetros recebidos pela navegação
   const route = useRoute();
 
   // Hook para controlar navegação
   const navigation = useNavigation();
 
-  // Estados inicializados vazios (evita problemas de uncontrolled components)
+  // Estados inicializados vazios
   const [nomeCategoria, setNomeCategoria] = useState('');
   const [descricaoCategoria, setDescricaoCategoria] = useState('');
   const [idCategoria, setIdCategoria] = useState(null);

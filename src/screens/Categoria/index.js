@@ -1,13 +1,9 @@
-// Importa a barra de status do Expo
 import { StatusBar } from 'expo-status-bar';
 
-// Hooks do React para estado, efeitos e otimização de funções
 import { useState, useEffect, useCallback } from 'react';
 
-// Componentes visuais do React Native
 import { StyleSheet, Text, View, TouchableOpacity, FlatList, Alert } from 'react-native';
 
-// Navegação entre telas
 import { useNavigation, useFocusEffect } from '@react-navigation/native';
 
 import api from '../../api/api';
@@ -53,7 +49,6 @@ export default function CategoriaScreen() {
 
   // Função para deletar uma categoria
   async function deletarCategoria(item) {
-    // Exibe alerta de confirmação
     Alert.alert('Confirmação', 'Deseja realmente excluir esta categoria?',
       [
         {
@@ -107,7 +102,6 @@ export default function CategoriaScreen() {
       navigation.navigate('CategoriaScreenEditar', item)
 
     } catch (error) {
-      // Tratamento de erro (mensagem reaproveitada)
       if (error?.message?.includes('FOREIGN KEY constraint failed')) {
         Alert.alert(
           "Exclusão bloqueada",
